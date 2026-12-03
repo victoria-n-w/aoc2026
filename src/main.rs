@@ -3,6 +3,7 @@ use std::{collections::HashMap, fs};
 use clap::{Parser, ValueEnum};
 
 mod day01;
+mod day02;
 mod solve;
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -22,7 +23,7 @@ struct Cli {
 }
 
 fn main() {
-    let days: HashMap<u32, solve::DayImpl> = HashMap::from([(1, day01::IMPL)]);
+    let days: HashMap<u32, solve::DayImpl> = HashMap::from([(1, day01::IMPL), (2, day02::IMPL)]);
 
     let cli = Cli::parse();
 
