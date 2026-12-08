@@ -5,6 +5,8 @@ use clap::{Parser, ValueEnum};
 mod ai01;
 mod day01;
 mod day02;
+mod day03;
+mod day05;
 mod solve;
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -28,7 +30,12 @@ struct Cli {
 }
 
 fn main() {
-    let days: HashMap<u32, solve::DayImpl> = HashMap::from([(1, day01::IMPL), (2, day02::IMPL)]);
+    let days: HashMap<u32, solve::DayImpl> = HashMap::from([
+        (1, day01::IMPL),
+        (2, day02::IMPL),
+        (3, day03::IMPL),
+        (5, day05::IMPL),
+    ]);
     let ai_days: HashMap<u32, solve::DayImpl> = HashMap::from([(1, ai01::IMPL)]);
 
     let cli = Cli::parse();

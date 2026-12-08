@@ -1,4 +1,4 @@
-// Zero-shot AI file
+// Zero-shot AI file, as a curiosity
 use std::collections::HashMap;
 
 use crate::solve::DayImpl;
